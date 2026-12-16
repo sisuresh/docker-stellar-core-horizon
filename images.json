@@ -331,5 +331,49 @@
       "continue-on-error": true,
       "additional-tests": []
     }
+  },
+  {
+    "tag": "p31-cap-0091",
+    "inherit": "nightly-next",
+    "events": [
+      "push"
+    ],
+    "config": {
+      "protocol_version_default": 31,
+      "protocol_version_default_autoupdate": false,
+      "horizon_skip_protocol_version_check": true
+    },
+    "deps": [
+      {
+        "name": "xdr",
+        "repo": "sisuresh/rs-stellar-xdr",
+        "ref": "44b4fc05c5ff6b502b5f44bc2ceafb74351aa642"
+      },
+      {
+        "name": "core",
+        "repo": "sisuresh/stellar-core",
+        "ref": "00cc640cb58593ee329c8024e519d52f8838d3fd",
+        "options": {
+          "configure_flags": "--disable-tests --enable-next-protocol-version-unsafe-for-production"
+        }
+      },
+      {
+        "name": "rpc",
+        "repo": "sisuresh/stellar-rpc",
+        "ref": "f308cd29d092ea0b5fe2417c672bb9ca6fec03dc"
+      },
+      {
+        "name": "horizon",
+        "repo": "sisuresh/stellar-horizon",
+        "ref": "28d2caf44efc3bae7166ea26349f01b6cd9bce10",
+        "options": {
+          "pkg": "github.com/stellar/stellar-horizon"
+        }
+      }
+    ],
+    "tests": {
+      "continue-on-error": true,
+      "additional-tests": []
+    }
   }
 ]
