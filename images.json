@@ -396,7 +396,7 @@
       {
         "name": "core",
         "repo": "sisuresh/stellar-core",
-        "ref": "f7d102f2b9f4286c6808105f5657ece1bea1d9bb",
+        "ref": "a4b3d6994126037d6d575434e889aec4fc81226a",
         "options": {
           "configure_flags": "--disable-tests --enable-next-protocol-version-unsafe-for-production"
         }
