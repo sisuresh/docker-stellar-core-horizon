@@ -391,12 +391,12 @@
       {
         "name": "xdr",
         "repo": "sisuresh/rs-stellar-xdr",
-        "ref": "ba01346d928b13cfe551cc406519e5f5c064bf8e"
+        "ref": "e9055dd22785fd0d29ec63a40ca5da0a74b87ab5"
       },
       {
         "name": "core",
         "repo": "sisuresh/stellar-core",
-        "ref": "6d2829272cb3a226a3fe9a370f05b6dd20bf0f26",
+        "ref": "f7d102f2b9f4286c6808105f5657ece1bea1d9bb",
         "options": {
           "configure_flags": "--disable-tests --enable-next-protocol-version-unsafe-for-production"
         }
@@ -404,12 +404,12 @@
       {
         "name": "rpc",
         "repo": "sisuresh/stellar-rpc",
-        "ref": "219237ddccad13219af06d0b3911ecb69e8fc989"
+        "ref": "efe2fc813dec15c9d9743e3869bb879b8d859584"
       },
       {
         "name": "horizon",
         "repo": "sisuresh/stellar-horizon",
-        "ref": "14e03eafdb630cc5497e161d08cee9539446f126",
+        "ref": "b69e5ee909bbfaeb030d428ab1b6cbad6a233b39",
         "options": {
           "pkg": "github.com/stellar/stellar-horizon"
         }
